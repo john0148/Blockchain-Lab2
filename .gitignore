@@ -1,0 +1,47 @@
+# Dependencies
+**/node_modules/
+package-lock.json
+yarn.lock
+
+# Build outputs
+build/
+dist/
+out/
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Blockchain specific
+cache/
+artifacts/
+typechain/
+typechain-types/
+
+# Hardhat
+coverage/
+coverage.json
+.coverage_*
+.cache
+
+# Testing
+*.test.cache
+test-results/
+
+# Temporary files
+*.tmp
+*.temp
+.temp/
